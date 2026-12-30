@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple personal portfolio website.">
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">Your Name</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <p class="eyebrow">Hello, I’m</p>
+      <h1>Your Name</h1>
+      <p class="intro">Your role or area of study goes here. Use this space for a short introduction and what you enjoy working on.</p>
+      <a class="button" href="#projects">See selected work</a>
+    </section>
+    <section id="about" class="section">
+      <p class="eyebrow">A little about me</p>
+      <h2>Curious, thoughtful, and ready to build.</h2>
+      <p>Replace this paragraph with a few sentences about your background, interests, and the kind of opportunities you’re looking for.</p>
+    </section>
+    <section id="projects" class="section">
+      <p class="eyebrow">Selected work</p>
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="card-number">01</span>
+          <h3>Project title</h3>
+          <p>A short description of the problem, your approach, and the result.</p>
+          <span class="tag">Add a skill or tool</span>
+        </article>
+        <article class="card">
+          <span class="card-number">02</span>
+          <h3>Another project</h3>
+          <p>Highlight a class project, personal experiment, or piece of work you’re proud of.</p>
+          <span class="tag">Add a skill or tool</span>
+        </article>
+        <article class="card">
+          <span class="card-number">03</span>
+          <h3>One more project</h3>
+          <p>Keep this concise and link to a demo or write-up when you have one.</p>
+          <span class="tag">Add a skill or tool</span>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="section contact">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let’s connect.</h2>
+      <p>Replace the example address with the contact details you want to share.</p>
+      <a class="contact-link" href="mailto:hello@example.com">hello@example.com</a>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Your Name · Built with care.</footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
